@@ -1,3 +1,6 @@
+Dit project is gemaakt met twee andere studenten, vermeld in dit document, Mijn gedeelte dat ik heb gedaan, is de multiplayer functie met de controllers en de MQTT API backend voor de berichten
+
+
 # Werkplaats 6 - Pacman
 Gemaakt door; Ishan, Dylan & Hamza
 
